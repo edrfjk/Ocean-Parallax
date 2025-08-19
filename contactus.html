@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="contactus.css">
+    <title>Team Contacts</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body background="img/part1.gif">
+
+
+<!-- Hamburger Menu Toggle -->
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="menu-btn">
+    <span></span>
+    <span></span>
+    <span></span>
+    </label>
+
+<!-- Sidebar -->
+    <nav class="sidebar">
+        <header>BSIT 2A</header>
+        <ul>
+            <li><a href="paral.html"> Homepage</a></li>
+            <li><a href="aboutus.html"> About Us</a></li>
+        </ul>
+    </nav>
+
+<!-- Team container -->
+        <div class="team-container">
+            <!-- Repeat for each member -->
+            <div class="team-member">
+                <img src="img/eidref.jpg" alt="Eidref Jake Manalansan">
+                <h3>Eidref Jake Manalansan</h3>
+                <p>Leader</p>
+                <a href="https://web.facebook.com/eidrefjk" class="contact-button">Visit</a>
+            </div>
+            <div class="team-member">
+                <img src="img/jaypee.jpg" alt="Jaypee Pagaduan">
+                <h3>Jaypee Pagaduan</h3>
+                <p>Member</p>
+                <a href="https://web.facebook.com/profile.php?id=100011235527671" class="contact-button">Visit</a>
+            </div>
+            <div class="team-member">
+                <img src="img/sandy.jpg" alt="Sandy Mae Micua">
+                <h3>Sandy Mae Micua</h3>
+                <p>Member</p>
+                <a href="https://web.facebook.com/sandy.micua.7" class="contact-button">Visit</a>
+            </div>
+            <div class="team-member">
+                <img src="img/allyza.jpg" alt="Allyza Kaye Wong">
+                <h3>Allyza Kaye Wong</h3>
+                <p>Member</p>
+                <a href="https://web.facebook.com/profile.php?id=61552023367754" class="contact-button">Visit</a>
+            </div>
+            <div class="team-member">
+                <img src="img/lea.jpg" alt="Janilea Ugma">
+                <h3>Janilea Ugma</h3>
+                <p>Member</p>
+                <a href="https://web.facebook.com/ugma.janilea" class="contact-button">Visit</a>
+            </div>
+        </div>
+
+        <script>
+            const toggleBtn = document.getElementById('toggle-btn');
+            const sidebar = document.getElementById('sidebar');
+
+            toggleBtn.addEventListener('click', () => {
+                sidebar.classList.toggle('active');
+            });
+        </script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
+    <title>Underwater Adventure</title>
+</head>
+<body>
+    <audio id="background-music" src="soundeffects/underwater.mp3" autoplay loop></audio>
+    
+<!-- Hamburger Menu Toggle -->
+<input type="checkbox" id="menu-toggle">
+<label for="menu-toggle" class="menu-btn">
+ <span></span>
+ <span></span>
+ <span></span>
+</label>
+
+<!-- Sidebar -->
+<nav class="sidebar">
+    <header>BSIT 2A</header>
+    <ul>
+        <li><a href="aboutus.html"> About Us</a></li>
+        <li><a href="contactus.html"> Contact Us</a></li>
+    </ul>
+</nav>
+
+<!-- Main Sections -->
+    <section class="intro">
+        <video autoplay muted loop id="ocean-video">
+            <source src="part1.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <h1 title="Did you know that about 70% of the oxygen we breathe comes from marine plants like phytoplankton?" class="section-title">Welcome to the Underwater Adventure</h1>
+        <p class="info-text surface-info">The surface is where sunlight first touches the ocean, providing warmth and light. Seagulls and other sea birds can be seen flying above.</p>
+        <img src="img/seagull.png" class="seagull" alt="Seagull">
+    </section>
+
+    <section class="shallow">
+        <video autoplay muted loop id="shallow-video">
+            <source src="part2.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <h2 title="Coral reefs are often called the 'rainforests of the sea' because they host some of the richest biodiversity on Earth!" class="section-title">Explore the Shallow Waters</h2>
+        <p class="info-text shallow-info">Shallow waters are teeming with life. Coral reefs, clownfish, and other vibrant species thrive here.</p>
+        <img src="img/fish.gif" class="fish" alt="Clownfish">
+        <img src="img/fish1.gif" class="starfish" alt="Fish">
+    </section>
+
+    <section class="mid-depth">
+        <video autoplay muted loop id="depth-video">
+            <source src="part3.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <h2 title="Sea turtles can live up to 100 years and have been around since the time of the dinosaurs!" class="section-title">Dive into Mid-Level Depths</h2>
+        <p class="info-text mid-depth-info">As you dive deeper, sunlight fades, and creatures like sea turtles and octopuses appear. These waters are home to many larger fish.</p>
+        <img src="img/seaturtle.gif" class="turtle" alt="Sea Turtle">
+        <img src="img/octopus.gif" class="octopus" alt="Octopus">
+    </section>
+
+    <section class="deep-ocean">
+        <video autoplay muted loop id="depth-video">
+            <source src="part4.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <h2 title="The deepest part of the ocean, the Mariana Trench, is about 36,000 feet deep (nearly 7 miles)!" class="section-title">Venture into the Deep Ocean</h2>
+        <p class="info-text deep-ocean-info">In the deep ocean, light is scarce, and creatures like sharks and manta rays dominate. It's a world of giants and mystery.</p>
+        <img src="img/shark1.gif" class="shark" alt="Great White Shark">
+        <img src="img/mantaray.png" class="ray" alt="Manta Ray">
+    </section>
+
+    <section class="abyss">
+        <h2 title="Some jellyfish glow in the dark through a process called bioluminescence, used to attract prey or confuse predators." class="section-title">Explore the Abyss</h2>
+        <p class="info-text abyss-info">The abyss is a dark, cold region of the ocean, home to bioluminescent creatures like jellyfish and the eerie anglerfish.</p>
+        <img src="img/jellyfish.gif" class="jellyfish" alt="Bioluminescent Jellyfish">
+        <img src="img/Anglerfish.webp" class="anglerfish" alt="Anglerfish">
+    </section>
+
+    <section class="ocean-floor">
+        <h2 title="Hydrothermal vents on the ocean floor can spew water heated to over 700°F (371°C)!" class="section-title">Discover the Ocean Floor</h2>
+        <p class="info-text ocean-floor-info">The ocean floor is a barren, mysterious place. Sunken ships and hydrothermal vents create an otherworldly landscape.</p>
+        <img src="img/sunkenship.png" class="sunken-ship" alt="Sunken Ship">
+        <img src="img/vent1.jpg" class="hydrothermal-vent" alt="Hydrothermal Vent">
+    </section>
+</body>
+</html>

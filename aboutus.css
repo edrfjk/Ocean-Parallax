@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css?family=Roboto:300,400,400i,500');
+
+/* General Reset */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+}
+/* Sidebar styling */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: -250px;
+    width: 250px;
+    height: 100%;
+    background: #042331;
+    text-align: center;
+    background-color: #042331;
+    transition: 0.3s;
+    z-index: 999;
+}
+.sidebar header {
+    font-size: 22px;
+    color: white;
+    line-height: 70px;
+    text-align: center;
+    background: #063146;
+}
+.sidebar ul {
+      list-style-type: none;
+      padding: 0;
+}
+.sidebar ul li {
+      text-align: left;
+}
+.sidebar ul li a{
+    display: block;
+    padding: 15px 30px;
+    color: white;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    transition: 0.2s;
+}
+  
+.sidebar ul li a:hover {
+      padding-left: 40px;
+      background-color: rgba(255, 255, 255, 0.1);
+}
+  
+/* Toggle Button styling */
+.menu-btn {
+      position: fixed;
+      top: 15px;
+      left: 15px;
+      z-index: 1000;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      width: 30px;
+      height: 20px;
+      cursor: pointer;
+}
+  
+.menu-btn span {
+    display: block;
+    height: 3px;
+    width: 100%;
+    background-color: #f7f3f3;
+}
+  
+/*Toggle sidebar */
+#menu-toggle {
+      display: none;
+}
+  
+#menu-toggle:checked + .menu-btn + .sidebar {
+      left: 0;
+}
+
+
+/* About Section Styles */
+.about-section {
+    height: 100vh;
+    background-image: url(img/ocean1.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.about-container {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 800px;
+}
+
+/* Simplified Heading and Paragraph Styles */
+.about-section h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.about-section p {
+    font-size: 1.5rem;
+    line-height: 1.6;
+    font-family: 'Arial', sans-serif;
+}
